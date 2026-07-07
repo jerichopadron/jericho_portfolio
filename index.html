@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jericho Padron — Student Portfolio</title>
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">Jericho<span class="dot">.Dev</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <canvas id="network-canvas"></canvas>
+
+  <div class="hero-content">
+    <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+    <h1 class="hero-title">I Am <span class="accent">Jericho Padron</span></h1>
+    <p class="hero-sub">
+      I'm a Information Technology student who loves turning ideas into clean, working
+      websites. I'm currently learning full-stack development.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">About Me</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-photo">
+      <div class="photo-frame">
+        <img src="jericho.jpg" alt="Portrait of Jericho Padron">
+      </div>
+      <div class="photo-badge">2+ yrs<br>Learning to code</div>
+    </div>
+
+    <div class="about-text">
+      <p class="eyebrow eyebrow-dark">About Me</p>
+      <h2 class="section-title">I Am a Curious <span class="accent">Web Developer</span></h2>
+      <p class="about-desc">
+        I'm a third-year Information Technology student with a growing passion for
+        front-end development. I enjoy the moment an idea on paper
+        turns into something you can click, scroll, and interact with.
+      </p>
+      <p class="about-desc">
+        My goal is to graduate into a front-end or full-stack development.
+      </p>
+
+      <ul class="info-list">
+        <li><span class="info-label">Name</span><span>: Jericho Padron</span></li>
+        <li><span class="info-label">Level</span><span>: 3rd Year, BS Information Technology</span></li>
+        <li><span class="info-label">Address</span><span>: San Pablo, Isabela</span></li>
+        <li><span class="info-label">Phone</span><span>: +63 900 123 4567</span></li>
+        <li><span class="info-label">Email</span><span>: jerichopadron@gmail.com</span></li>
+      </ul>
+
+      <a href="#" class="btn btn-primary">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">What I Know</p>
+    <h2 class="section-title">My <span class="accent">Skills</span></h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-col">
+      <h3 class="skill-col-title">Technical Skills</h3>
+
+      <div class="skill-bar">
+        <div class="skill-bar-label"><span>HTML &amp; CSS</span><span>52%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="52"></div></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-bar-label"><span>JavaScript</span><span>30%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="30"></div></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-bar-label"><span>Python</span><span>8%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="8"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-col">
+      <h3 class="skill-col-title">Soft Skills</h3>
+      <div class="soft-skills">
+        <div class="soft-card">
+          <div class="soft-icon">🧩</div>
+          <h4>Problem Solving</h4>
+          <p>Breaking big, messy problems into small solvable steps.</p>
+        </div>
+        <div class="soft-card">
+          <div class="soft-icon">🤝</div>
+          <h4>Teamwork</h4>
+          <p>Comfortable in group projects, code reviews, and pair programming.</p>
+        </div>
+        <div class="soft-card">
+          <div class="soft-icon">⏱️</div>
+          <h4>Time Management</h4>
+          <p>Balancing coursework, projects, and deadlines without the panic.</p>
+        </div>
+        <div class="soft-card">
+          <div class="soft-icon">💬</div>
+          <h4>Communication</h4>
+          <p>Explaining technical ideas clearly to both devs and non-devs.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">My Work</p>
+    <h2 class="section-title">Recent <span class="accent">Projects</span></h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="project-card">
+      <div class="project-thumb thumb-1"></div>
+      <div class="project-body">
+        <h3>Simple Project Website</h3>
+        <p>A Cagayan Valley Tourist website for those want to visit and explore Cagayan Valley.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-thumb thumb-2"></div>
+      <div class="project-body">
+        <h3>Clinic Management</h3>
+        <p>A clinic management system that streamlines patient appointments, medical records, billing, and staff management in one easy-to-use platform.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+  <div class="section-head">
+    <p class="eyebrow eyebrow-dark">Academic Background</p>
+    <h2 class="section-title">My <span class="accent">Education</span></h2>
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-date">2024 — Present</span>
+        <h3>BS in Information Technology</h3>
+        <p class="timeline-place">Cagayan State University</p>
+        <p>Focused on web development, data structures.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-date">2022— 2024</span>
+        <h3>Senior High School, GAS Strand</h3>
+        <p class="timeline-place">Simanu National High School</p>
+        <p>Graduated with honors</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <p class="eyebrow">Get In Touch</p>
+      <h2 class="section-title section-title-light">Let's Work <span class="accent">Together</span></h2>
+      <p class="contact-desc">
+        A project, or just want to say hi? My inbox is always open.
+      </p>
+
+      <ul class="contact-details">
+        <li>📍 San Pablo, Isabela</li>
+        <li>✉️ jerichopadron@gmail.com</li>
+        <li>📞 +63 900 123 4567</li>
+      </ul>
+
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me a little about your project..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER   -->
+<footer class="footer">
+  <p>© <span id="year"></span> Jericho Padron. All rights reserved.</p>
+  <a href="#home" class="back-to-top">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
